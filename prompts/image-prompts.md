@@ -29,7 +29,7 @@ paste the exact prompt here
 ### 2026-12-20 — RAAJ double exposure portrait
 
 - **Tool/model:** ChatGPT (used in a CapCut video tutorial)
-- **Status:** untested
+- **Status:** works
 - **Seed:** none recorded
 - **Style code:** none recorded
 - **Settings:** not recorded
