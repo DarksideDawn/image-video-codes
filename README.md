@@ -1,37 +1,15 @@
-# Image & Video Codes
+# Prompt journal
 
-Journal of prompts, seed/style codes, and scripts for image and video generation.
-No secrets, API keys, or private links here — this repo is public.
+Copy and paste prompts here. Newest at the top.
 
-## Index
+To add one: click the pencil icon on this file, add a heading with the date, paste the prompt under it, and add the result link if you have one.
 
-| Date | Type | Tool | Entry | Notes |
-|---|---|---|---|---|
-| 2026-12-20 | Image | ChatGPT | [RAAJ double exposure portrait](prompts/image-prompts.md#2026-12-20--raaj-double-exposure-portrait) | Works; from a CapCut tutorial |
+---
 
-## Where things go
+## 2026-12-20 — RAAJ double exposure portrait
 
-| What | File |
-|---|---|
-| Image prompts | [prompts/image-prompts.md](prompts/image-prompts.md) |
-| Video prompts | [prompts/video-prompts.md](prompts/video-prompts.md) |
-| Seed and style codes | [seed-and-style-codes.md](seed-and-style-codes.md) |
-| Scripts | [scripts/](scripts/) |
+Result: https://youtu.be/Hmi8pABEHZk
 
-## Adding an entry
-
-1. Open the file for that type from the table above.
-2. Copy the template at the top of that file into a new section.
-3. Fill it in, and add a row to the Index table with the date, type, tool, and a link to the section.
-
-Example index row:
-
-`| 2026-12-20 | Image | GPT image | [Neon alley poster](prompts/image-prompts.md#2026-12-20-neon-alley-poster) | Liked the lighting |`
-
-## Conventions
-
-- Dates as `YYYY-MM-DD`; headings as `YYYY-MM-DD — short title`.
-- Put prompts and code in fenced code blocks, with the prompt text unedited so it stays reproducible.
-- Record the tool/model name exactly as the product shows it.
-- Results: link if public, otherwise describe the output in one line.
-- Mark status as `untested`, `works`, or `needs fixes`.
+```
+Cinematic double exposure portrait of the same man from the uploaded image, preserving his exact facial features, beard style, hairstyle, body proportions, pose, outfit attitude, and side-profile direction. Transform the portrait into a bold black-and-white halftone manga-style artwork with heavy graintexture, deep contrast, and dramatic cinematicshadows. Behind him, place a massive 3D “RAAJ” typography in deep crimson red, creating a powerful silhouette and layered depth effect. A strong white volumetric lightbeam cuts diagonally across the frame, illuminating floating dust particles, smoke, and subtle atmospheric mist for a glowing cinematic mood. The subject’s expression should feel calm, confident, and intense. Keep the composition minimal yet powerful, with ultra-detailed facial texture and sharp jawline lighting. Add high-end poster aesthetics, realistic depth, cinematic contrast, and premium editorial styling. Background should remain dark and moody with soft haze and spotlight
+```
