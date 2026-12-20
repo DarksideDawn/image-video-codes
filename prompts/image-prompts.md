@@ -33,7 +33,7 @@ paste the exact prompt here
 - **Seed:** none recorded
 - **Style code:** none recorded
 - **Settings:** not recorded
-- **Result:** not recorded
+- **Result:** [youtu.be/Hmi8pABEHZk](https://youtu.be/Hmi8pABEHZk)
 - **Notes:** Image-to-image prompt; expects an uploaded reference photo. Text kept as provided.
 
 Prompt:

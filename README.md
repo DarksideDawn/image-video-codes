@@ -7,7 +7,7 @@ No secrets, API keys, or private links here — this repo is public.
 
 | Date | Type | Tool | Entry | Notes |
 |---|---|---|---|---|
-| 2026-12-20 | Image | ChatGPT | [RAAJ double exposure portrait](prompts/image-prompts.md#2026-12-20--raaj-double-exposure-portrait) | Untested; from a CapCut tutorial |
+| 2026-12-20 | Image | ChatGPT | [RAAJ double exposure portrait](prompts/image-prompts.md#2026-12-20--raaj-double-exposure-portrait) | Works; from a CapCut tutorial |
 
 ## Where things go
 
